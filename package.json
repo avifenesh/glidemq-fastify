@@ -72,5 +72,8 @@
     "typescript": "^7.0.2",
     "vitest": "^4.1.12",
     "zod": "^4.6.7"
+  },
+  "overrides": {
+    "vite": "8.3.8"
   }
 }
